@@ -16,6 +16,10 @@ router.get("/foro", function (req, res){
     res.send("El centro de salud HospitalSanitApp celebra el numero de loteria que es el 121212. 'imagen'");
 })
 
+router.get("/citas", function (req, res){
+    console.log("bienvenido a la lista de citas");
+    res.send("Lista de citas <br>1. 08/01/2027 - 09:00 - Medicina general - Dra. García <br>2. 12/01/2027 - 10:30 - Pediatría - Dr. López <br>3. 15/01/2027 - 12:00 - Dermatología - Dra. Martínez <br>4. 20/01/2027 - 16:15 - Traumatología - Dr. Sánchez");
+})
 
 
 
